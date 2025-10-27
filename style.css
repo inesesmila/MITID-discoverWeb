@@ -1,0 +1,35 @@
+body {
+    background-color: darkolivegreen;
+    color: aliceblue;
+}
+
+h2{
+    background-color: rgb(77, 41, 9);
+  
+
+    padding: 3em 0em 5em 1em;
+    margin: 5em;
+}
+
+img {
+    width: 30%
+}
+
+#thisParticularLi {
+    text-decoration: underline;
+}
+
+#container {
+    background-color: bisque;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(77, 41, 9);
+    border: solid 3px white;
+}
